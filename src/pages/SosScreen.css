@@ -1,0 +1,96 @@
+.header--sos {
+  text-align: center;
+  padding-top: var(--spacing-8);
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  border-bottom: none;
+  box-shadow: none;
+  background-color: var(--color-background);
+}
+
+.impact-card {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+  background: linear-gradient(135deg, #FF7E67 0%, #E85D44 100%);
+  border-radius: var(--radius-card);
+  padding: var(--spacing-4);
+  margin-top: var(--spacing-6);
+  text-align: left;
+  box-shadow: 0 8px 16px rgba(232, 93, 68, 0.2);
+}
+
+.impact-card__icon {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 12px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sos-options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.sos-card {
+  border: 1px solid var(--color-primary-light);
+}
+
+.sos-card__header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+}
+
+.sos-card__icon-wrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-icon);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bg-primary-light {
+  background-color: var(--color-primary-light);
+}
+
+.mt-4 {
+  margin-top: var(--spacing-4);
+}
+
+.embedded-map {
+  margin-top: var(--spacing-4);
+  height: 120px;
+  background-color: #E2E8F0; /* Soft map color */
+  background-image: radial-gradient(#CBD5E1 1px, transparent 1px);
+  background-size: 20px 20px;
+  border-radius: var(--radius-icon);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.embedded-map::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, rgba(255,255,255,0.4) 25%, transparent 25%, transparent 50%, rgba(255,255,255,0.4) 50%, rgba(255,255,255,0.4) 75%, transparent 75%, transparent);
+  background-size: 40px 40px;
+  opacity: 0.2;
+}
+
+.embedded-map__overlay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 1;
+}

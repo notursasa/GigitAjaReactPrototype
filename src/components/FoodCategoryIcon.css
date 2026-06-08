@@ -1,0 +1,52 @@
+.category-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-2);
+  cursor: pointer;
+  width: fit-content;
+}
+
+.category-icon__circle {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-icon);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  transition: all 0.2s ease-in-out;
+  box-shadow: var(--shadow-sm);
+}
+
+.category-icon__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  transition: color 0.2s;
+}
+
+/* Active / Hover States */
+.category-icon:hover .category-icon__circle {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.category-icon:hover .category-icon__label {
+  color: var(--color-text);
+}
+
+.category-icon--active .category-icon__circle {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #FFFFFF;
+}
+
+.category-icon--active .category-icon__label {
+  color: var(--color-primary);
+  font-weight: 600;
+}
